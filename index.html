@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>悠悠有品饰品价差看板</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Full-bleed Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-block">
+          <h1 class="brand-title">悠悠有品饰品价差看板</h1>
+          <div class="status-indicator">
+            <span class="status-square ok" id="freshSquare"></span>
+            <span id="updatedAtText">正在加载行情数据...</span>
+          </div>
+        </div>
+
+        <div class="primary-actions">
+          <button type="button" class="btn btn-primary" id="btnRefresh">刷新数据</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Workspace Navigation -->
+    <nav class="workspace-nav" aria-label="视图切换">
+      <div class="workspace-nav-inner">
+        <div class="tab-list" role="tablist">
+          <button type="button" class="nav-tab active" role="tab" data-tab="monitor" aria-selected="true">实时行情与价差</button>
+          <button type="button" class="nav-tab" role="tab" data-tab="history" aria-selected="false">历史快照记录 <span class="mono tab-count" id="historyTabCount">0</span></button>
+        </div>
+        <div class="nav-meta">只读分享页</div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="workspace-main">
+      <!-- View 1: Live Monitor Table -->
+      <section class="view-panel active" id="view-monitor">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <input type="text" id="searchInput" class="text-input" placeholder="搜索饰品名称或磨损..." />
+          </div>
+          <div class="toolbar-right">
+            <label class="inline-select">
+              <span class="field-label">排序</span>
+              <select id="sortSelect" class="select-input">
+                <option value="wear">按磨损排序（先略磨再久经）</option>
+                <option value="name">按饰品名称排序</option>
+                <option value="spread_desc">差额百分比从高到低（最窄优先）</option>
+                <option value="spread_asc">差额百分比从低到高</option>
+                <option value="sale_asc">当前在售最低价从低到高</option>
+                <option value="sale_desc">当前在售最低价从高到低</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table responsive-table" id="monitorTable">
+            <thead>
+              <tr>
+                <th>饰品名称</th>
+                <th>磨损</th>
+                <th class="num-col">当前在售最低价</th>
+                <th class="num-col">磨损不限求购最高价</th>
+                <th class="num-col">差额百分比</th>
+              </tr>
+            </thead>
+            <tbody id="monitorTableBody">
+              <tr>
+                <td colspan="5" class="empty-cell">正在加载行情数据...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Inline Item Trend Drawer -->
+        <section class="trend-panel hidden" id="trendPanel">
+          <div class="trend-header">
+            <div>
+              <h2 class="section-heading" id="trendTitle">历史价格走势</h2>
+              <p class="section-desc" id="trendSub">点击上方任意饰品行可切换查看该饰品的历次快照变化</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnCloseTrend">收起走势</button>
+          </div>
+          <div class="trend-body">
+            <div class="trend-chart-wrap" id="trendChartWrap"></div>
+            <div class="trend-table-wrap">
+              <table class="data-table compact-table">
+                <thead>
+                  <tr>
+                    <th>时间</th>
+                    <th class="num-col">在售最低</th>
+                    <th class="num-col">不限求购</th>
+                    <th class="num-col">价差</th>
+                  </tr>
+                </thead>
+                <tbody id="trendTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- View 2: History Snapshots -->
+      <section class="view-panel" id="view-history">
+        <div class="history-layout">
+          <aside class="history-sidebar">
+            <div class="pane-header">
+              <h2 class="section-heading">历次快照记录</h2>
+            </div>
+            <div class="history-list" id="historyList">
+              <div class="empty-cell">暂无历史快照</div>
+            </div>
+          </aside>
+
+          <div class="history-detail">
+            <div class="pane-header">
+              <div>
+                <h2 class="section-heading" id="historyDetailTitle">请选择左侧任意一次历史快照</h2>
+                <p class="section-desc" id="historyDetailMeta">展示当时各饰品在售最低价、磨损不限求购最高价与价差</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table responsive-table">
+                <thead>
+                  <tr>
+                    <th>饰品名称</th>
+                    <th>磨损</th>
+                    <th class="num-col">当前在售最低价</th>
+                    <th class="num-col">磨损不限求购最高价</th>
+                    <th class="num-col">差额百分比</th>
+                  </tr>
+                </thead>
+                <tbody id="historyDetailBody">
+                  <tr>
+                    <td colspan="5" class="empty-cell">暂无快照详情</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast hidden" id="toast"></div>
+  </div>
+
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
