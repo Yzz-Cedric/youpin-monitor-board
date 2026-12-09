@@ -328,9 +328,9 @@ function renderHistoryList() {
 function renderHistoryDetail(run) {
   if (!run) return;
   els.historyDetailTitle.textContent = `快照：${formatTime(run.finishedAt)}`;
-  els.historyDetailMeta.textContent = `共记录 ${run.items.length} 项饰品，按磨损顺序展示`;
+  els.historyDetailMeta.textContent = `共记录 ${run.items.length} 项饰品，按差额百分比从低到高展示`;
 
-  const items = sortByWearOrder(run.items || []);
+  const items = [...(run.items || [])].sort((a, b) => (a.spreadPct ?? 9999) - (b.spreadPct ?? 9999));
   if (items.length === 0) {
     els.historyDetailBody.innerHTML = '<tr><td colspan="5" class="empty-cell">本次快照无有效数据</td></tr>';
     return;
