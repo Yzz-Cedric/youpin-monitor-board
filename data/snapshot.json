@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-14T03:42:04.016Z",
+  "generatedAt": "2026-12-14T03:59:31.831Z",
   "alertEnabled": false,
   "defaultThresholdPct": -10,
   "latestRun": {
-    "runId": "run_1797219170613_575fbe",
-    "finishedAt": "2026-12-14T03:42:03.937Z",
+    "runId": "run_1797220204000_8e8aae",
+    "finishedAt": "2026-12-14T03:59:31.760Z",
     "items": [
       {
         "templateId": "47848",
         "itemName": "摩托手套（★） | 薄荷",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47848&gameId=730",
-        "saleLowest": 14880,
+        "saleLowest": 14879.5,
         "buyUnlimited": 14180,
-        "spreadAbs": -700,
+        "spreadAbs": -699.5,
         "spreadPct": -4.7,
-        "queriedAt": "2026-12-14T03:33:07.620Z"
+        "queriedAt": "2026-12-14T03:50:20.012Z"
       },
       {
         "templateId": "5000",
         "itemName": "摩托手套（★） | 薄荷",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=5000&gameId=730",
-        "saleLowest": 11488,
+        "saleLowest": 11470,
         "buyUnlimited": 11110,
-        "spreadAbs": -378,
-        "spreadPct": -3.29,
-        "queriedAt": "2026-12-14T03:33:19.502Z"
+        "spreadAbs": -360,
+        "spreadPct": -3.14,
+        "queriedAt": "2026-12-14T03:50:31.975Z"
       },
       {
         "templateId": "51841",
         "itemName": "专业手套（★） | 元勋",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51841&gameId=730",
-        "saleLowest": 5999,
-        "buyUnlimited": 5650,
-        "spreadAbs": -349,
-        "spreadPct": -5.82,
-        "queriedAt": "2026-12-14T03:33:33.012Z"
+        "saleLowest": 5998.5,
+        "buyUnlimited": 5600,
+        "spreadAbs": -398.5,
+        "spreadPct": -6.64,
+        "queriedAt": "2026-12-14T03:50:44.577Z"
       },
       {
         "templateId": "7357",
         "itemName": "专业手套（★） | 元勋",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7357&gameId=730",
-        "saleLowest": 5733.33,
-        "buyUnlimited": 5410,
-        "spreadAbs": -323.33,
-        "spreadPct": -5.64,
-        "queriedAt": "2026-12-14T03:33:44.277Z"
+        "saleLowest": 5600,
+        "buyUnlimited": 5420,
+        "spreadAbs": -180,
+        "spreadPct": -3.21,
+        "queriedAt": "2026-12-14T03:50:56.692Z"
       },
       {
         "templateId": "53026",
@@ -56,43 +56,43 @@
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=53026&gameId=730",
         "saleLowest": 7300,
-        "buyUnlimited": 6710,
-        "spreadAbs": -590,
-        "spreadPct": -8.08,
-        "queriedAt": "2026-12-14T03:33:58.613Z"
+        "buyUnlimited": 6900,
+        "spreadAbs": -400,
+        "spreadPct": -5.48,
+        "queriedAt": "2026-12-14T03:51:08.942Z"
       },
       {
         "templateId": "2744",
         "itemName": "驾驶手套（★） | 深红织物",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2744&gameId=730",
-        "saleLowest": 6960,
-        "buyUnlimited": 6720,
-        "spreadAbs": -240,
-        "spreadPct": -3.45,
-        "queriedAt": "2026-12-14T03:34:09.875Z"
+        "saleLowest": 6900,
+        "buyUnlimited": 6730,
+        "spreadAbs": -170,
+        "spreadPct": -2.46,
+        "queriedAt": "2026-12-14T03:51:19.742Z"
       },
       {
         "templateId": "49802",
         "itemName": "运动手套（★） | 干旱",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=49802&gameId=730",
-        "saleLowest": 7699.5,
-        "buyUnlimited": 7250,
-        "spreadAbs": -449.5,
-        "spreadPct": -5.84,
-        "queriedAt": "2026-12-14T03:34:22.796Z"
+        "saleLowest": 7650,
+        "buyUnlimited": 7260,
+        "spreadAbs": -390,
+        "spreadPct": -5.1,
+        "queriedAt": "2026-12-14T03:51:31.361Z"
       },
       {
         "templateId": "2781",
         "itemName": "运动手套（★） | 干旱",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2781&gameId=730",
-        "saleLowest": 6834,
-        "buyUnlimited": 6690,
-        "spreadAbs": -144,
-        "spreadPct": -2.11,
-        "queriedAt": "2026-12-14T03:34:34.424Z"
+        "saleLowest": 6828,
+        "buyUnlimited": 6640,
+        "spreadAbs": -188,
+        "spreadPct": -2.75,
+        "queriedAt": "2026-12-14T03:51:45.063Z"
       },
       {
         "templateId": "46189",
@@ -100,21 +100,21 @@
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=46189&gameId=730",
         "saleLowest": 36697,
-        "buyUnlimited": 36010,
-        "spreadAbs": -687,
-        "spreadPct": -1.87,
-        "queriedAt": "2026-12-14T03:34:48.733Z"
+        "buyUnlimited": 35200,
+        "spreadAbs": -1497,
+        "spreadPct": -4.08,
+        "queriedAt": "2026-12-14T03:51:59.807Z"
       },
       {
         "templateId": "13177",
         "itemName": "运动手套（★） | 树篱迷宫",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=13177&gameId=730",
-        "saleLowest": 21000,
+        "saleLowest": 21748,
         "buyUnlimited": 20690,
-        "spreadAbs": -310,
-        "spreadPct": -1.48,
-        "queriedAt": "2026-12-14T03:35:03.948Z"
+        "spreadAbs": -1058,
+        "spreadPct": -4.86,
+        "queriedAt": "2026-12-14T03:52:16.092Z"
       },
       {
         "templateId": "45307",
@@ -125,7 +125,7 @@
         "buyUnlimited": 8220,
         "spreadAbs": -380,
         "spreadPct": -4.42,
-        "queriedAt": "2026-12-14T03:35:49.772Z"
+        "queriedAt": "2026-12-14T03:53:12.361Z"
       },
       {
         "templateId": "13167",
@@ -136,7 +136,7 @@
         "buyUnlimited": 7160,
         "spreadAbs": -200,
         "spreadPct": -2.72,
-        "queriedAt": "2026-12-14T03:36:02.621Z"
+        "queriedAt": "2026-12-14T03:53:24.271Z"
       },
       {
         "templateId": "49282",
@@ -147,18 +147,18 @@
         "buyUnlimited": 3230,
         "spreadAbs": -179.5,
         "spreadPct": -5.26,
-        "queriedAt": "2026-12-14T03:36:14.400Z"
+        "queriedAt": "2026-12-14T03:53:35.833Z"
       },
       {
         "templateId": "885",
         "itemName": "摩托手套（★） | *嘣！*",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=885&gameId=730",
-        "saleLowest": 3359.5,
+        "saleLowest": 3359,
         "buyUnlimited": 3220,
-        "spreadAbs": -139.5,
-        "spreadPct": -4.15,
-        "queriedAt": "2026-12-14T03:36:24.842Z"
+        "spreadAbs": -139,
+        "spreadPct": -4.14,
+        "queriedAt": "2026-12-14T03:53:46.409Z"
       },
       {
         "templateId": "47524",
@@ -166,10 +166,10 @@
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47524&gameId=730",
         "saleLowest": 14249.5,
-        "buyUnlimited": 13420,
-        "spreadAbs": -829.5,
-        "spreadPct": -5.82,
-        "queriedAt": "2026-12-14T03:36:42.659Z"
+        "buyUnlimited": 13410,
+        "spreadAbs": -839.5,
+        "spreadPct": -5.89,
+        "queriedAt": "2026-12-14T03:54:01.735Z"
       },
       {
         "templateId": "44280",
@@ -177,54 +177,54 @@
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44280&gameId=730",
         "saleLowest": 11199.5,
-        "buyUnlimited": 10980,
-        "spreadAbs": -219.5,
-        "spreadPct": -1.96,
-        "queriedAt": "2026-12-14T03:36:54.147Z"
+        "buyUnlimited": 11000,
+        "spreadAbs": -199.5,
+        "spreadPct": -1.78,
+        "queriedAt": "2026-12-14T03:54:13.067Z"
       },
       {
         "templateId": "52711",
         "itemName": "摩托手套（★） | 清凉薄荷",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=52711&gameId=730",
-        "saleLowest": 7139,
-        "buyUnlimited": 6860,
-        "spreadAbs": -279,
-        "spreadPct": -3.91,
-        "queriedAt": "2026-12-14T03:37:06.052Z"
+        "saleLowest": 7120,
+        "buyUnlimited": 6840,
+        "spreadAbs": -280,
+        "spreadPct": -3.93,
+        "queriedAt": "2026-12-14T03:54:25.372Z"
       },
       {
         "templateId": "2140",
         "itemName": "摩托手套（★） | 清凉薄荷",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2140&gameId=730",
-        "saleLowest": 6445,
-        "buyUnlimited": 6270,
-        "spreadAbs": -175,
-        "spreadPct": -2.72,
-        "queriedAt": "2026-12-14T03:37:17.845Z"
+        "saleLowest": 6400,
+        "buyUnlimited": 6280,
+        "spreadAbs": -120,
+        "spreadPct": -1.87,
+        "queriedAt": "2026-12-14T03:54:41.937Z"
       },
       {
         "templateId": "2574",
         "itemName": "摩托手套（★） | 日蚀",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2574&gameId=730",
-        "saleLowest": 3199,
+        "saleLowest": 3198.5,
         "buyUnlimited": 3000,
-        "spreadAbs": -199,
-        "spreadPct": -6.22,
-        "queriedAt": "2026-12-14T03:37:30.224Z"
+        "spreadAbs": -198.5,
+        "spreadPct": -6.21,
+        "queriedAt": "2026-12-14T03:54:54.316Z"
       },
       {
         "templateId": "1246",
         "itemName": "摩托手套（★） | 日蚀",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=1246&gameId=730",
-        "saleLowest": 2930,
-        "buyUnlimited": 2870,
-        "spreadAbs": -60,
-        "spreadPct": -2.05,
-        "queriedAt": "2026-12-14T03:37:43.354Z"
+        "saleLowest": 2974,
+        "buyUnlimited": 2880,
+        "spreadAbs": -94,
+        "spreadPct": -3.16,
+        "queriedAt": "2026-12-14T03:55:11.285Z"
       },
       {
         "templateId": "44772",
@@ -235,7 +235,7 @@
         "buyUnlimited": 2950,
         "spreadAbs": -150,
         "spreadPct": -4.84,
-        "queriedAt": "2026-12-14T03:38:29.735Z"
+        "queriedAt": "2026-12-14T03:55:54.197Z"
       },
       {
         "templateId": "44080",
@@ -243,10 +243,10 @@
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44080&gameId=730",
         "saleLowest": 2540,
-        "buyUnlimited": 2410,
-        "spreadAbs": -130,
-        "spreadPct": -5.12,
-        "queriedAt": "2026-12-14T03:38:41.912Z"
+        "buyUnlimited": 2420,
+        "spreadAbs": -120,
+        "spreadPct": -4.72,
+        "queriedAt": "2026-12-14T03:56:09.505Z"
       },
       {
         "templateId": "55135",
@@ -257,29 +257,29 @@
         "buyUnlimited": 4700,
         "spreadAbs": -250,
         "spreadPct": -5.05,
-        "queriedAt": "2026-12-14T03:38:55.476Z"
+        "queriedAt": "2026-12-14T03:56:22.657Z"
       },
       {
         "templateId": "3108",
         "itemName": "驾驶手套（★） | 月色织物",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3108&gameId=730",
-        "saleLowest": 4743,
+        "saleLowest": 4700,
         "buyUnlimited": 4610,
-        "spreadAbs": -133,
-        "spreadPct": -2.8,
-        "queriedAt": "2026-12-14T03:39:05.420Z"
+        "spreadAbs": -90,
+        "spreadPct": -1.91,
+        "queriedAt": "2026-12-14T03:56:33.906Z"
       },
       {
         "templateId": "48184",
         "itemName": "驾驶手套（★） | 护卫",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=48184&gameId=730",
-        "saleLowest": 3359.5,
-        "buyUnlimited": 3180,
-        "spreadAbs": -179.5,
-        "spreadPct": -5.34,
-        "queriedAt": "2026-12-14T03:39:16.461Z"
+        "saleLowest": 3300,
+        "buyUnlimited": 3200,
+        "spreadAbs": -100,
+        "spreadPct": -3.03,
+        "queriedAt": "2026-12-14T03:56:46.959Z"
       },
       {
         "templateId": "45089",
@@ -290,18 +290,18 @@
         "buyUnlimited": 3110,
         "spreadAbs": -70,
         "spreadPct": -2.2,
-        "queriedAt": "2026-12-14T03:39:27.994Z"
+        "queriedAt": "2026-12-14T03:56:59.785Z"
       },
       {
         "templateId": "50528",
         "itemName": "裹手（★） | 恶土",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=50528&gameId=730",
-        "saleLowest": 2995,
-        "buyUnlimited": 2840,
-        "spreadAbs": -155,
-        "spreadPct": -5.18,
-        "queriedAt": "2026-12-14T03:39:40.183Z"
+        "saleLowest": 2950,
+        "buyUnlimited": 2850,
+        "spreadAbs": -100,
+        "spreadPct": -3.39,
+        "queriedAt": "2026-12-14T03:57:11.595Z"
       },
       {
         "templateId": "7176",
@@ -309,32 +309,32 @@
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7176&gameId=730",
         "saleLowest": 2399.5,
-        "buyUnlimited": 2290,
-        "spreadAbs": -109.5,
-        "spreadPct": -4.56,
-        "queriedAt": "2026-12-14T03:39:53.000Z"
+        "buyUnlimited": 2270,
+        "spreadAbs": -129.5,
+        "spreadPct": -5.4,
+        "queriedAt": "2026-12-14T03:57:22.861Z"
       },
       {
         "templateId": "51456",
         "itemName": "裹手（★） | 云杉 DDPAT",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51456&gameId=730",
-        "saleLowest": 2490,
-        "buyUnlimited": 2400,
-        "spreadAbs": -90,
-        "spreadPct": -3.61,
-        "queriedAt": "2026-12-14T03:40:05.922Z"
+        "saleLowest": 2480,
+        "buyUnlimited": 2380,
+        "spreadAbs": -100,
+        "spreadPct": -4.03,
+        "queriedAt": "2026-12-14T03:57:34.495Z"
       },
       {
         "templateId": "45135",
         "itemName": "裹手（★） | 云杉 DDPAT",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45135&gameId=730",
-        "saleLowest": 2120,
+        "saleLowest": 2100,
         "buyUnlimited": 2080,
-        "spreadAbs": -40,
-        "spreadPct": -1.89,
-        "queriedAt": "2026-12-14T03:40:19.383Z"
+        "spreadAbs": -20,
+        "spreadPct": -0.95,
+        "queriedAt": "2026-12-14T03:57:45.781Z"
       },
       {
         "templateId": "43526",
@@ -345,66 +345,468 @@
         "buyUnlimited": 3400,
         "spreadAbs": -348.88,
         "spreadPct": -9.31,
-        "queriedAt": "2026-12-14T03:41:04.188Z"
+        "queriedAt": "2026-12-14T03:58:34.184Z"
       },
       {
         "templateId": "2304",
         "itemName": "裹手（★） | 皮革",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2304&gameId=730",
-        "saleLowest": 3444,
-        "buyUnlimited": 3280,
-        "spreadAbs": -164,
-        "spreadPct": -4.76,
-        "queriedAt": "2026-12-14T03:41:16.281Z"
+        "saleLowest": 3427,
+        "buyUnlimited": 3270,
+        "spreadAbs": -157,
+        "spreadPct": -4.58,
+        "queriedAt": "2026-12-14T03:58:45.247Z"
       },
       {
         "templateId": "47686",
         "itemName": "裹手（★） | 屠夫",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47686&gameId=730",
-        "saleLowest": 3769,
-        "buyUnlimited": 3610,
-        "spreadAbs": -159,
-        "spreadPct": -4.22,
-        "queriedAt": "2026-12-14T03:41:29.449Z"
+        "saleLowest": 3799,
+        "buyUnlimited": 3600,
+        "spreadAbs": -199,
+        "spreadPct": -5.24,
+        "queriedAt": "2026-12-14T03:58:57.484Z"
       },
       {
         "templateId": "3274",
         "itemName": "裹手（★） | 屠夫",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3274&gameId=730",
-        "saleLowest": 3397.5,
-        "buyUnlimited": 3300,
-        "spreadAbs": -97.5,
-        "spreadPct": -2.87,
-        "queriedAt": "2026-12-14T03:41:39.569Z"
+        "saleLowest": 3370,
+        "buyUnlimited": 3290,
+        "spreadAbs": -80,
+        "spreadPct": -2.37,
+        "queriedAt": "2026-12-14T03:59:08.875Z"
       },
       {
         "templateId": "44698",
         "itemName": "专业手套（★） | 森林 DDPAT",
         "wearName": "略有磨损",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44698&gameId=730",
-        "saleLowest": 1987.5,
-        "buyUnlimited": 1850,
-        "spreadAbs": -137.5,
-        "spreadPct": -6.92,
-        "queriedAt": "2026-12-14T03:41:53.326Z"
+        "saleLowest": 1980,
+        "buyUnlimited": 1840,
+        "spreadAbs": -140,
+        "spreadPct": -7.07,
+        "queriedAt": "2026-12-14T03:59:21.801Z"
       },
       {
         "templateId": "2938",
         "itemName": "专业手套（★） | 森林 DDPAT",
         "wearName": "久经沙场",
         "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2938&gameId=730",
-        "saleLowest": 1800,
-        "buyUnlimited": 1730,
-        "spreadAbs": -70,
-        "spreadPct": -3.89,
-        "queriedAt": "2026-12-14T03:42:03.937Z"
+        "saleLowest": 1825,
+        "buyUnlimited": 1750,
+        "spreadAbs": -75,
+        "spreadPct": -4.11,
+        "queriedAt": "2026-12-14T03:59:31.760Z"
       }
     ]
   },
   "history": [
+    {
+      "runId": "run_1797220204000_8e8aae",
+      "finishedAt": "2026-12-14T03:59:31.760Z",
+      "items": [
+        {
+          "templateId": "47848",
+          "itemName": "摩托手套（★） | 薄荷",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47848&gameId=730",
+          "saleLowest": 14879.5,
+          "buyUnlimited": 14180,
+          "spreadAbs": -699.5,
+          "spreadPct": -4.7,
+          "queriedAt": "2026-12-14T03:50:20.012Z"
+        },
+        {
+          "templateId": "5000",
+          "itemName": "摩托手套（★） | 薄荷",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=5000&gameId=730",
+          "saleLowest": 11470,
+          "buyUnlimited": 11110,
+          "spreadAbs": -360,
+          "spreadPct": -3.14,
+          "queriedAt": "2026-12-14T03:50:31.975Z"
+        },
+        {
+          "templateId": "51841",
+          "itemName": "专业手套（★） | 元勋",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51841&gameId=730",
+          "saleLowest": 5998.5,
+          "buyUnlimited": 5600,
+          "spreadAbs": -398.5,
+          "spreadPct": -6.64,
+          "queriedAt": "2026-12-14T03:50:44.577Z"
+        },
+        {
+          "templateId": "7357",
+          "itemName": "专业手套（★） | 元勋",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7357&gameId=730",
+          "saleLowest": 5600,
+          "buyUnlimited": 5420,
+          "spreadAbs": -180,
+          "spreadPct": -3.21,
+          "queriedAt": "2026-12-14T03:50:56.692Z"
+        },
+        {
+          "templateId": "53026",
+          "itemName": "驾驶手套（★） | 深红织物",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=53026&gameId=730",
+          "saleLowest": 7300,
+          "buyUnlimited": 6900,
+          "spreadAbs": -400,
+          "spreadPct": -5.48,
+          "queriedAt": "2026-12-14T03:51:08.942Z"
+        },
+        {
+          "templateId": "2744",
+          "itemName": "驾驶手套（★） | 深红织物",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2744&gameId=730",
+          "saleLowest": 6900,
+          "buyUnlimited": 6730,
+          "spreadAbs": -170,
+          "spreadPct": -2.46,
+          "queriedAt": "2026-12-14T03:51:19.742Z"
+        },
+        {
+          "templateId": "49802",
+          "itemName": "运动手套（★） | 干旱",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=49802&gameId=730",
+          "saleLowest": 7650,
+          "buyUnlimited": 7260,
+          "spreadAbs": -390,
+          "spreadPct": -5.1,
+          "queriedAt": "2026-12-14T03:51:31.361Z"
+        },
+        {
+          "templateId": "2781",
+          "itemName": "运动手套（★） | 干旱",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2781&gameId=730",
+          "saleLowest": 6828,
+          "buyUnlimited": 6640,
+          "spreadAbs": -188,
+          "spreadPct": -2.75,
+          "queriedAt": "2026-12-14T03:51:45.063Z"
+        },
+        {
+          "templateId": "46189",
+          "itemName": "运动手套（★） | 树篱迷宫",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=46189&gameId=730",
+          "saleLowest": 36697,
+          "buyUnlimited": 35200,
+          "spreadAbs": -1497,
+          "spreadPct": -4.08,
+          "queriedAt": "2026-12-14T03:51:59.807Z"
+        },
+        {
+          "templateId": "13177",
+          "itemName": "运动手套（★） | 树篱迷宫",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=13177&gameId=730",
+          "saleLowest": 21748,
+          "buyUnlimited": 20690,
+          "spreadAbs": -1058,
+          "spreadPct": -4.86,
+          "queriedAt": "2026-12-14T03:52:16.092Z"
+        },
+        {
+          "templateId": "45307",
+          "itemName": "专业手套（★） | 翠绿之网",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45307&gameId=730",
+          "saleLowest": 8600,
+          "buyUnlimited": 8220,
+          "spreadAbs": -380,
+          "spreadPct": -4.42,
+          "queriedAt": "2026-12-14T03:53:12.361Z"
+        },
+        {
+          "templateId": "13167",
+          "itemName": "专业手套（★） | 翠绿之网",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=13167&gameId=730",
+          "saleLowest": 7360,
+          "buyUnlimited": 7160,
+          "spreadAbs": -200,
+          "spreadPct": -2.72,
+          "queriedAt": "2026-12-14T03:53:24.271Z"
+        },
+        {
+          "templateId": "49282",
+          "itemName": "摩托手套（★） | *嘣！*",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=49282&gameId=730",
+          "saleLowest": 3409.5,
+          "buyUnlimited": 3230,
+          "spreadAbs": -179.5,
+          "spreadPct": -5.26,
+          "queriedAt": "2026-12-14T03:53:35.833Z"
+        },
+        {
+          "templateId": "885",
+          "itemName": "摩托手套（★） | *嘣！*",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=885&gameId=730",
+          "saleLowest": 3359,
+          "buyUnlimited": 3220,
+          "spreadAbs": -139,
+          "spreadPct": -4.14,
+          "queriedAt": "2026-12-14T03:53:46.409Z"
+        },
+        {
+          "templateId": "47524",
+          "itemName": "运动手套（★） | 超导体",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47524&gameId=730",
+          "saleLowest": 14249.5,
+          "buyUnlimited": 13410,
+          "spreadAbs": -839.5,
+          "spreadPct": -5.89,
+          "queriedAt": "2026-12-14T03:54:01.735Z"
+        },
+        {
+          "templateId": "44280",
+          "itemName": "运动手套（★） | 超导体",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44280&gameId=730",
+          "saleLowest": 11199.5,
+          "buyUnlimited": 11000,
+          "spreadAbs": -199.5,
+          "spreadPct": -1.78,
+          "queriedAt": "2026-12-14T03:54:13.067Z"
+        },
+        {
+          "templateId": "52711",
+          "itemName": "摩托手套（★） | 清凉薄荷",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=52711&gameId=730",
+          "saleLowest": 7120,
+          "buyUnlimited": 6840,
+          "spreadAbs": -280,
+          "spreadPct": -3.93,
+          "queriedAt": "2026-12-14T03:54:25.372Z"
+        },
+        {
+          "templateId": "2140",
+          "itemName": "摩托手套（★） | 清凉薄荷",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2140&gameId=730",
+          "saleLowest": 6400,
+          "buyUnlimited": 6280,
+          "spreadAbs": -120,
+          "spreadPct": -1.87,
+          "queriedAt": "2026-12-14T03:54:41.937Z"
+        },
+        {
+          "templateId": "2574",
+          "itemName": "摩托手套（★） | 日蚀",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2574&gameId=730",
+          "saleLowest": 3198.5,
+          "buyUnlimited": 3000,
+          "spreadAbs": -198.5,
+          "spreadPct": -6.21,
+          "queriedAt": "2026-12-14T03:54:54.316Z"
+        },
+        {
+          "templateId": "1246",
+          "itemName": "摩托手套（★） | 日蚀",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=1246&gameId=730",
+          "saleLowest": 2974,
+          "buyUnlimited": 2880,
+          "spreadAbs": -94,
+          "spreadPct": -3.16,
+          "queriedAt": "2026-12-14T03:55:11.285Z"
+        },
+        {
+          "templateId": "44772",
+          "itemName": "驾驶手套（★） | 菱背蛇纹",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44772&gameId=730",
+          "saleLowest": 3100,
+          "buyUnlimited": 2950,
+          "spreadAbs": -150,
+          "spreadPct": -4.84,
+          "queriedAt": "2026-12-14T03:55:54.197Z"
+        },
+        {
+          "templateId": "44080",
+          "itemName": "驾驶手套（★） | 菱背蛇纹",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44080&gameId=730",
+          "saleLowest": 2540,
+          "buyUnlimited": 2420,
+          "spreadAbs": -120,
+          "spreadPct": -4.72,
+          "queriedAt": "2026-12-14T03:56:09.505Z"
+        },
+        {
+          "templateId": "55135",
+          "itemName": "驾驶手套（★） | 月色织物",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=55135&gameId=730",
+          "saleLowest": 4950,
+          "buyUnlimited": 4700,
+          "spreadAbs": -250,
+          "spreadPct": -5.05,
+          "queriedAt": "2026-12-14T03:56:22.657Z"
+        },
+        {
+          "templateId": "3108",
+          "itemName": "驾驶手套（★） | 月色织物",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3108&gameId=730",
+          "saleLowest": 4700,
+          "buyUnlimited": 4610,
+          "spreadAbs": -90,
+          "spreadPct": -1.91,
+          "queriedAt": "2026-12-14T03:56:33.906Z"
+        },
+        {
+          "templateId": "48184",
+          "itemName": "驾驶手套（★） | 护卫",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=48184&gameId=730",
+          "saleLowest": 3300,
+          "buyUnlimited": 3200,
+          "spreadAbs": -100,
+          "spreadPct": -3.03,
+          "queriedAt": "2026-12-14T03:56:46.959Z"
+        },
+        {
+          "templateId": "45089",
+          "itemName": "驾驶手套（★） | 护卫",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45089&gameId=730",
+          "saleLowest": 3180,
+          "buyUnlimited": 3110,
+          "spreadAbs": -70,
+          "spreadPct": -2.2,
+          "queriedAt": "2026-12-14T03:56:59.785Z"
+        },
+        {
+          "templateId": "50528",
+          "itemName": "裹手（★） | 恶土",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=50528&gameId=730",
+          "saleLowest": 2950,
+          "buyUnlimited": 2850,
+          "spreadAbs": -100,
+          "spreadPct": -3.39,
+          "queriedAt": "2026-12-14T03:57:11.595Z"
+        },
+        {
+          "templateId": "7176",
+          "itemName": "裹手（★） | 恶土",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7176&gameId=730",
+          "saleLowest": 2399.5,
+          "buyUnlimited": 2270,
+          "spreadAbs": -129.5,
+          "spreadPct": -5.4,
+          "queriedAt": "2026-12-14T03:57:22.861Z"
+        },
+        {
+          "templateId": "51456",
+          "itemName": "裹手（★） | 云杉 DDPAT",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51456&gameId=730",
+          "saleLowest": 2480,
+          "buyUnlimited": 2380,
+          "spreadAbs": -100,
+          "spreadPct": -4.03,
+          "queriedAt": "2026-12-14T03:57:34.495Z"
+        },
+        {
+          "templateId": "45135",
+          "itemName": "裹手（★） | 云杉 DDPAT",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45135&gameId=730",
+          "saleLowest": 2100,
+          "buyUnlimited": 2080,
+          "spreadAbs": -20,
+          "spreadPct": -0.95,
+          "queriedAt": "2026-12-14T03:57:45.781Z"
+        },
+        {
+          "templateId": "43526",
+          "itemName": "裹手（★） | 皮革",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=43526&gameId=730",
+          "saleLowest": 3748.88,
+          "buyUnlimited": 3400,
+          "spreadAbs": -348.88,
+          "spreadPct": -9.31,
+          "queriedAt": "2026-12-14T03:58:34.184Z"
+        },
+        {
+          "templateId": "2304",
+          "itemName": "裹手（★） | 皮革",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2304&gameId=730",
+          "saleLowest": 3427,
+          "buyUnlimited": 3270,
+          "spreadAbs": -157,
+          "spreadPct": -4.58,
+          "queriedAt": "2026-12-14T03:58:45.247Z"
+        },
+        {
+          "templateId": "47686",
+          "itemName": "裹手（★） | 屠夫",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47686&gameId=730",
+          "saleLowest": 3799,
+          "buyUnlimited": 3600,
+          "spreadAbs": -199,
+          "spreadPct": -5.24,
+          "queriedAt": "2026-12-14T03:58:57.484Z"
+        },
+        {
+          "templateId": "3274",
+          "itemName": "裹手（★） | 屠夫",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3274&gameId=730",
+          "saleLowest": 3370,
+          "buyUnlimited": 3290,
+          "spreadAbs": -80,
+          "spreadPct": -2.37,
+          "queriedAt": "2026-12-14T03:59:08.875Z"
+        },
+        {
+          "templateId": "44698",
+          "itemName": "专业手套（★） | 森林 DDPAT",
+          "wearName": "略有磨损",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44698&gameId=730",
+          "saleLowest": 1980,
+          "buyUnlimited": 1840,
+          "spreadAbs": -140,
+          "spreadPct": -7.07,
+          "queriedAt": "2026-12-14T03:59:21.801Z"
+        },
+        {
+          "templateId": "2938",
+          "itemName": "专业手套（★） | 森林 DDPAT",
+          "wearName": "久经沙场",
+          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2938&gameId=730",
+          "saleLowest": 1825,
+          "buyUnlimited": 1750,
+          "spreadAbs": -75,
+          "spreadPct": -4.11,
+          "queriedAt": "2026-12-14T03:59:31.760Z"
+        }
+      ]
+    },
     {
       "runId": "run_1797219170613_575fbe",
       "finishedAt": "2026-12-14T03:42:03.937Z",
@@ -23913,418 +24315,10 @@
           "queriedAt": "2026-12-13T10:29:54.797Z"
         }
       ]
-    },
-    {
-      "runId": "run_1797156160313_43757d",
-      "finishedAt": "2026-12-13T10:12:18.086Z",
-      "items": [
-        {
-          "templateId": "47848",
-          "itemName": "摩托手套（★） | 薄荷",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47848&gameId=730",
-          "saleLowest": 15540,
-          "buyUnlimited": 14960,
-          "spreadAbs": -580,
-          "spreadPct": -3.73,
-          "queriedAt": "2026-12-13T10:02:56.256Z"
-        },
-        {
-          "templateId": "5000",
-          "itemName": "摩托手套（★） | 薄荷",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=5000&gameId=730",
-          "saleLowest": 12230,
-          "buyUnlimited": 11910,
-          "spreadAbs": -320,
-          "spreadPct": -2.62,
-          "queriedAt": "2026-12-13T10:03:07.773Z"
-        },
-        {
-          "templateId": "51841",
-          "itemName": "专业手套（★） | 元勋",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51841&gameId=730",
-          "saleLowest": 6209.5,
-          "buyUnlimited": 6050,
-          "spreadAbs": -159.5,
-          "spreadPct": -2.57,
-          "queriedAt": "2026-12-13T10:03:21.353Z"
-        },
-        {
-          "templateId": "7357",
-          "itemName": "专业手套（★） | 元勋",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7357&gameId=730",
-          "saleLowest": 5863,
-          "buyUnlimited": 5720,
-          "spreadAbs": -143,
-          "spreadPct": -2.44,
-          "queriedAt": "2026-12-13T10:03:32.871Z"
-        },
-        {
-          "templateId": "53026",
-          "itemName": "驾驶手套（★） | 深红织物",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=53026&gameId=730",
-          "saleLowest": 7555.05,
-          "buyUnlimited": 7170,
-          "spreadAbs": -385.05,
-          "spreadPct": -5.1,
-          "queriedAt": "2026-12-13T10:03:43.585Z"
-        },
-        {
-          "templateId": "2744",
-          "itemName": "驾驶手套（★） | 深红织物",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2744&gameId=730",
-          "saleLowest": 7045.5,
-          "buyUnlimited": 6930,
-          "spreadAbs": -115.5,
-          "spreadPct": -1.64,
-          "queriedAt": "2026-12-13T10:03:54.253Z"
-        },
-        {
-          "templateId": "49802",
-          "itemName": "运动手套（★） | 干旱",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=49802&gameId=730",
-          "saleLowest": 7998,
-          "buyUnlimited": 7720,
-          "spreadAbs": -278,
-          "spreadPct": -3.48,
-          "queriedAt": "2026-12-13T10:04:07.855Z"
-        },
-        {
-          "templateId": "2781",
-          "itemName": "运动手套（★） | 干旱",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2781&gameId=730",
-          "saleLowest": 7156.88,
-          "buyUnlimited": 7050,
-          "spreadAbs": -106.88,
-          "spreadPct": -1.49,
-          "queriedAt": "2026-12-13T10:04:19.771Z"
-        },
-        {
-          "templateId": "46189",
-          "itemName": "运动手套（★） | 树篱迷宫",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=46189&gameId=730",
-          "saleLowest": 36793.5,
-          "buyUnlimited": 35300,
-          "spreadAbs": -1493.5,
-          "spreadPct": -4.06,
-          "queriedAt": "2026-12-13T10:04:34.244Z"
-        },
-        {
-          "templateId": "13177",
-          "itemName": "运动手套（★） | 树篱迷宫",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=13177&gameId=730",
-          "saleLowest": 22000,
-          "buyUnlimited": 21500,
-          "spreadAbs": -500,
-          "spreadPct": -2.27,
-          "queriedAt": "2026-12-13T10:04:52.149Z"
-        },
-        {
-          "templateId": "45307",
-          "itemName": "专业手套（★） | 翠绿之网",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45307&gameId=730",
-          "saleLowest": 8999,
-          "buyUnlimited": 8410,
-          "spreadAbs": -589,
-          "spreadPct": -6.55,
-          "queriedAt": "2026-12-13T10:05:44.603Z"
-        },
-        {
-          "templateId": "13167",
-          "itemName": "专业手套（★） | 翠绿之网",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=13167&gameId=730",
-          "saleLowest": 7750,
-          "buyUnlimited": 7650,
-          "spreadAbs": -100,
-          "spreadPct": -1.29,
-          "queriedAt": "2026-12-13T10:05:55.461Z"
-        },
-        {
-          "templateId": "49282",
-          "itemName": "摩托手套（★） | *嘣！*",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=49282&gameId=730",
-          "saleLowest": 3570,
-          "buyUnlimited": 3390,
-          "spreadAbs": -180,
-          "spreadPct": -5.04,
-          "queriedAt": "2026-12-13T10:06:08.399Z"
-        },
-        {
-          "templateId": "885",
-          "itemName": "摩托手套（★） | *嘣！*",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=885&gameId=730",
-          "saleLowest": 3393.5,
-          "buyUnlimited": 3300,
-          "spreadAbs": -93.5,
-          "spreadPct": -2.76,
-          "queriedAt": "2026-12-13T10:06:20.623Z"
-        },
-        {
-          "templateId": "47524",
-          "itemName": "运动手套（★） | 超导体",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47524&gameId=730",
-          "saleLowest": 14588,
-          "buyUnlimited": 14320,
-          "spreadAbs": -268,
-          "spreadPct": -1.84,
-          "queriedAt": "2026-12-13T10:06:38.579Z"
-        },
-        {
-          "templateId": "44280",
-          "itemName": "运动手套（★） | 超导体",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44280&gameId=730",
-          "saleLowest": 11888,
-          "buyUnlimited": 11700,
-          "spreadAbs": -188,
-          "spreadPct": -1.58,
-          "queriedAt": "2026-12-13T10:06:51.513Z"
-        },
-        {
-          "templateId": "52711",
-          "itemName": "摩托手套（★） | 清凉薄荷",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=52711&gameId=730",
-          "saleLowest": 7440,
-          "buyUnlimited": 7180,
-          "spreadAbs": -260,
-          "spreadPct": -3.49,
-          "queriedAt": "2026-12-13T10:07:04.962Z"
-        },
-        {
-          "templateId": "2140",
-          "itemName": "摩托手套（★） | 清凉薄荷",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2140&gameId=730",
-          "saleLowest": 6795.5,
-          "buyUnlimited": 6610,
-          "spreadAbs": -185.5,
-          "spreadPct": -2.73,
-          "queriedAt": "2026-12-13T10:07:17.796Z"
-        },
-        {
-          "templateId": "2574",
-          "itemName": "摩托手套（★） | 日蚀",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2574&gameId=730",
-          "saleLowest": 3349,
-          "buyUnlimited": 3210,
-          "spreadAbs": -139,
-          "spreadPct": -4.15,
-          "queriedAt": "2026-12-13T10:07:30.441Z"
-        },
-        {
-          "templateId": "1246",
-          "itemName": "摩托手套（★） | 日蚀",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=1246&gameId=730",
-          "saleLowest": 3098,
-          "buyUnlimited": 3030,
-          "spreadAbs": -68,
-          "spreadPct": -2.19,
-          "queriedAt": "2026-12-13T10:07:41.814Z"
-        },
-        {
-          "templateId": "44772",
-          "itemName": "驾驶手套（★） | 菱背蛇纹",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44772&gameId=730",
-          "saleLowest": 3229,
-          "buyUnlimited": 3050,
-          "spreadAbs": -179,
-          "spreadPct": -5.54,
-          "queriedAt": "2026-12-13T10:08:34.841Z"
-        },
-        {
-          "templateId": "44080",
-          "itemName": "驾驶手套（★） | 菱背蛇纹",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44080&gameId=730",
-          "saleLowest": 2645,
-          "buyUnlimited": 2580,
-          "spreadAbs": -65,
-          "spreadPct": -2.46,
-          "queriedAt": "2026-12-13T10:08:47.570Z"
-        },
-        {
-          "templateId": "55135",
-          "itemName": "驾驶手套（★） | 月色织物",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=55135&gameId=730",
-          "saleLowest": 5243,
-          "buyUnlimited": 4980,
-          "spreadAbs": -263,
-          "spreadPct": -5.02,
-          "queriedAt": "2026-12-13T10:09:01.483Z"
-        },
-        {
-          "templateId": "3108",
-          "itemName": "驾驶手套（★） | 月色织物",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3108&gameId=730",
-          "saleLowest": 4946,
-          "buyUnlimited": 4760,
-          "spreadAbs": -186,
-          "spreadPct": -3.76,
-          "queriedAt": "2026-12-13T10:09:13.329Z"
-        },
-        {
-          "templateId": "48184",
-          "itemName": "驾驶手套（★） | 护卫",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=48184&gameId=730",
-          "saleLowest": 3540,
-          "buyUnlimited": 3360,
-          "spreadAbs": -180,
-          "spreadPct": -5.08,
-          "queriedAt": "2026-12-13T10:09:25.772Z"
-        },
-        {
-          "templateId": "45089",
-          "itemName": "驾驶手套（★） | 护卫",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45089&gameId=730",
-          "saleLowest": 3346,
-          "buyUnlimited": 3270,
-          "spreadAbs": -76,
-          "spreadPct": -2.27,
-          "queriedAt": "2026-12-13T10:09:37.149Z"
-        },
-        {
-          "templateId": "50528",
-          "itemName": "裹手（★） | 恶土",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=50528&gameId=730",
-          "saleLowest": 3150,
-          "buyUnlimited": 3000,
-          "spreadAbs": -150,
-          "spreadPct": -4.76,
-          "queriedAt": "2026-12-13T10:09:49.409Z"
-        },
-        {
-          "templateId": "7176",
-          "itemName": "裹手（★） | 恶土",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=7176&gameId=730",
-          "saleLowest": 2560,
-          "buyUnlimited": 2500,
-          "spreadAbs": -60,
-          "spreadPct": -2.34,
-          "queriedAt": "2026-12-13T10:10:00.886Z"
-        },
-        {
-          "templateId": "51456",
-          "itemName": "裹手（★） | 云杉 DDPAT",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=51456&gameId=730",
-          "saleLowest": 2554,
-          "buyUnlimited": 2440,
-          "spreadAbs": -114,
-          "spreadPct": -4.46,
-          "queriedAt": "2026-12-13T10:10:13.141Z"
-        },
-        {
-          "templateId": "45135",
-          "itemName": "裹手（★） | 云杉 DDPAT",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=45135&gameId=730",
-          "saleLowest": 2218.39,
-          "buyUnlimited": 2180,
-          "spreadAbs": -38.39,
-          "spreadPct": -1.73,
-          "queriedAt": "2026-12-13T10:10:25.014Z"
-        },
-        {
-          "templateId": "43526",
-          "itemName": "裹手（★） | 皮革",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=43526&gameId=730",
-          "saleLowest": 3863.14,
-          "buyUnlimited": 3720,
-          "spreadAbs": -143.14,
-          "spreadPct": -3.71,
-          "queriedAt": "2026-12-13T10:11:20.912Z"
-        },
-        {
-          "templateId": "2304",
-          "itemName": "裹手（★） | 皮革",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2304&gameId=730",
-          "saleLowest": 3559,
-          "buyUnlimited": 3440,
-          "spreadAbs": -119,
-          "spreadPct": -3.34,
-          "queriedAt": "2026-12-13T10:11:31.753Z"
-        },
-        {
-          "templateId": "47686",
-          "itemName": "裹手（★） | 屠夫",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=47686&gameId=730",
-          "saleLowest": 3900,
-          "buyUnlimited": 3820,
-          "spreadAbs": -80,
-          "spreadPct": -2.05,
-          "queriedAt": "2026-12-13T10:11:44.756Z"
-        },
-        {
-          "templateId": "3274",
-          "itemName": "裹手（★） | 屠夫",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=3274&gameId=730",
-          "saleLowest": 3566,
-          "buyUnlimited": 3480,
-          "spreadAbs": -86,
-          "spreadPct": -2.41,
-          "queriedAt": "2026-12-13T10:11:55.893Z"
-        },
-        {
-          "templateId": "44698",
-          "itemName": "专业手套（★） | 森林 DDPAT",
-          "wearName": "略有磨损",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=44698&gameId=730",
-          "saleLowest": 2028.88,
-          "buyUnlimited": 1970,
-          "spreadAbs": -58.88,
-          "spreadPct": -2.9,
-          "queriedAt": "2026-12-13T10:12:06.893Z"
-        },
-        {
-          "templateId": "2938",
-          "itemName": "专业手套（★） | 森林 DDPAT",
-          "wearName": "久经沙场",
-          "url": "https://www.youpin898.com/market/goods-list?listType=10&templateId=2938&gameId=730",
-          "saleLowest": 1829.5,
-          "buyUnlimited": 1790,
-          "spreadAbs": -39.5,
-          "spreadPct": -2.16,
-          "queriedAt": "2026-12-13T10:12:18.086Z"
-        }
-      ]
     }
   ],
   "seriesByTemplateId": {
     "885": [
-      {
-        "timestamp": "2026-12-13T13:05:27.378Z",
-        "saleLowest": 3290,
-        "buyUnlimited": 3260,
-        "spreadPct": -0.91
-      },
       {
         "timestamp": "2026-12-13T13:23:32.864Z",
         "saleLowest": 3380,
@@ -24618,15 +24612,15 @@
         "saleLowest": 3359.5,
         "buyUnlimited": 3220,
         "spreadPct": -4.15
+      },
+      {
+        "timestamp": "2026-12-14T03:53:46.409Z",
+        "saleLowest": 3359,
+        "buyUnlimited": 3220,
+        "spreadPct": -4.14
       }
     ],
     "1246": [
-      {
-        "timestamp": "2026-12-13T13:06:49.166Z",
-        "saleLowest": 3090,
-        "buyUnlimited": 2930,
-        "spreadPct": -5.18
-      },
       {
         "timestamp": "2026-12-13T13:24:53.428Z",
         "saleLowest": 3094.5,
@@ -24920,15 +24914,15 @@
         "saleLowest": 2930,
         "buyUnlimited": 2870,
         "spreadPct": -2.05
+      },
+      {
+        "timestamp": "2026-12-14T03:55:11.285Z",
+        "saleLowest": 2974,
+        "buyUnlimited": 2880,
+        "spreadPct": -3.16
       }
     ],
     "2140": [
-      {
-        "timestamp": "2026-12-13T13:06:22.257Z",
-        "saleLowest": 6660,
-        "buyUnlimited": 6410,
-        "spreadPct": -3.75
-      },
       {
         "timestamp": "2026-12-13T13:24:25.619Z",
         "saleLowest": 6659.5,
@@ -25222,15 +25216,15 @@
         "saleLowest": 6445,
         "buyUnlimited": 6270,
         "spreadPct": -2.72
+      },
+      {
+        "timestamp": "2026-12-14T03:54:41.937Z",
+        "saleLowest": 6400,
+        "buyUnlimited": 6280,
+        "spreadPct": -1.87
       }
     ],
     "2304": [
-      {
-        "timestamp": "2026-12-13T13:10:39.664Z",
-        "saleLowest": 3484.5,
-        "buyUnlimited": 3380,
-        "spreadPct": -3
-      },
       {
         "timestamp": "2026-12-13T13:28:31.371Z",
         "saleLowest": 3549,
@@ -25524,15 +25518,15 @@
         "saleLowest": 3444,
         "buyUnlimited": 3280,
         "spreadPct": -4.76
+      },
+      {
+        "timestamp": "2026-12-14T03:58:45.247Z",
+        "saleLowest": 3427,
+        "buyUnlimited": 3270,
+        "spreadPct": -4.58
       }
     ],
     "2574": [
-      {
-        "timestamp": "2026-12-13T12:48:24.375Z",
-        "saleLowest": 3200,
-        "buyUnlimited": 3020,
-        "spreadPct": -5.62
-      },
       {
         "timestamp": "2026-12-13T13:06:36.792Z",
         "saleLowest": 3200,
@@ -25826,15 +25820,15 @@
         "saleLowest": 3199,
         "buyUnlimited": 3000,
         "spreadPct": -6.22
+      },
+      {
+        "timestamp": "2026-12-14T03:54:54.316Z",
+        "saleLowest": 3198.5,
+        "buyUnlimited": 3000,
+        "spreadPct": -6.21
       }
     ],
     "2744": [
-      {
-        "timestamp": "2026-12-13T13:02:41.954Z",
-        "saleLowest": 6979.5,
-        "buyUnlimited": 6750,
-        "spreadPct": -3.29
-      },
       {
         "timestamp": "2026-12-13T13:20:53.104Z",
         "saleLowest": 6979,
@@ -26128,15 +26122,15 @@
         "saleLowest": 6960,
         "buyUnlimited": 6720,
         "spreadPct": -3.45
+      },
+      {
+        "timestamp": "2026-12-14T03:51:19.742Z",
+        "saleLowest": 6900,
+        "buyUnlimited": 6730,
+        "spreadPct": -2.46
       }
     ],
     "2781": [
-      {
-        "timestamp": "2026-12-13T13:03:12.081Z",
-        "saleLowest": 6995,
-        "buyUnlimited": 6820,
-        "spreadPct": -2.5
-      },
       {
         "timestamp": "2026-12-13T13:21:23.486Z",
         "saleLowest": 6995,
@@ -26430,15 +26424,15 @@
         "saleLowest": 6834,
         "buyUnlimited": 6690,
         "spreadPct": -2.11
+      },
+      {
+        "timestamp": "2026-12-14T03:51:45.063Z",
+        "saleLowest": 6828,
+        "buyUnlimited": 6640,
+        "spreadPct": -2.75
       }
     ],
     "2938": [
-      {
-        "timestamp": "2026-12-13T13:11:32.001Z",
-        "saleLowest": 1819.5,
-        "buyUnlimited": 1760,
-        "spreadPct": -3.27
-      },
       {
         "timestamp": "2026-12-13T13:30:00.010Z",
         "saleLowest": 1850,
@@ -26732,15 +26726,15 @@
         "saleLowest": 1800,
         "buyUnlimited": 1730,
         "spreadPct": -3.89
+      },
+      {
+        "timestamp": "2026-12-14T03:59:31.760Z",
+        "saleLowest": 1825,
+        "buyUnlimited": 1750,
+        "spreadPct": -4.11
       }
     ],
     "3108": [
-      {
-        "timestamp": "2026-12-13T12:50:06.853Z",
-        "saleLowest": 4799.5,
-        "buyUnlimited": 4660,
-        "spreadPct": -2.91
-      },
       {
         "timestamp": "2026-12-13T13:08:24.532Z",
         "saleLowest": 4799.5,
@@ -27034,15 +27028,15 @@
         "saleLowest": 4743,
         "buyUnlimited": 4610,
         "spreadPct": -2.8
+      },
+      {
+        "timestamp": "2026-12-14T03:56:33.906Z",
+        "saleLowest": 4700,
+        "buyUnlimited": 4610,
+        "spreadPct": -1.91
       }
     ],
     "3274": [
-      {
-        "timestamp": "2026-12-13T13:11:07.220Z",
-        "saleLowest": 3495,
-        "buyUnlimited": 3350,
-        "spreadPct": -4.15
-      },
       {
         "timestamp": "2026-12-13T13:29:15.325Z",
         "saleLowest": 3500,
@@ -27336,15 +27330,15 @@
         "saleLowest": 3397.5,
         "buyUnlimited": 3300,
         "spreadPct": -2.87
+      },
+      {
+        "timestamp": "2026-12-14T03:59:08.875Z",
+        "saleLowest": 3370,
+        "buyUnlimited": 3290,
+        "spreadPct": -2.37
       }
     ],
     "5000": [
-      {
-        "timestamp": "2026-12-13T13:01:50.452Z",
-        "saleLowest": 11888,
-        "buyUnlimited": 11390,
-        "spreadPct": -4.19
-      },
       {
         "timestamp": "2026-12-13T13:20:02.524Z",
         "saleLowest": 11900,
@@ -27638,15 +27632,15 @@
         "saleLowest": 11488,
         "buyUnlimited": 11110,
         "spreadPct": -3.29
+      },
+      {
+        "timestamp": "2026-12-14T03:50:31.975Z",
+        "saleLowest": 11470,
+        "buyUnlimited": 11110,
+        "spreadPct": -3.14
       }
     ],
     "7176": [
-      {
-        "timestamp": "2026-12-13T13:09:16.393Z",
-        "saleLowest": 2508.9,
-        "buyUnlimited": 2420,
-        "spreadPct": -3.54
-      },
       {
         "timestamp": "2026-12-13T13:27:07.482Z",
         "saleLowest": 2508.3,
@@ -27940,15 +27934,15 @@
         "saleLowest": 2399.5,
         "buyUnlimited": 2290,
         "spreadPct": -4.56
+      },
+      {
+        "timestamp": "2026-12-14T03:57:22.861Z",
+        "saleLowest": 2399.5,
+        "buyUnlimited": 2270,
+        "spreadPct": -5.4
       }
     ],
     "7357": [
-      {
-        "timestamp": "2026-12-13T13:02:15.641Z",
-        "saleLowest": 5699.5,
-        "buyUnlimited": 5540,
-        "spreadPct": -2.8
-      },
       {
         "timestamp": "2026-12-13T13:20:29.037Z",
         "saleLowest": 5699,
@@ -28242,15 +28236,15 @@
         "saleLowest": 5733.33,
         "buyUnlimited": 5410,
         "spreadPct": -5.64
+      },
+      {
+        "timestamp": "2026-12-14T03:50:56.692Z",
+        "saleLowest": 5600,
+        "buyUnlimited": 5420,
+        "spreadPct": -3.21
       }
     ],
     "13167": [
-      {
-        "timestamp": "2026-12-13T12:46:45.131Z",
-        "saleLowest": 7549.5,
-        "buyUnlimited": 7310,
-        "spreadPct": -3.17
-      },
       {
         "timestamp": "2026-12-13T13:23:04.787Z",
         "saleLowest": 7650,
@@ -28544,15 +28538,15 @@
         "saleLowest": 7360,
         "buyUnlimited": 7160,
         "spreadPct": -2.72
+      },
+      {
+        "timestamp": "2026-12-14T03:53:24.271Z",
+        "saleLowest": 7360,
+        "buyUnlimited": 7160,
+        "spreadPct": -2.72
       }
     ],
     "13177": [
-      {
-        "timestamp": "2026-12-13T12:45:44.250Z",
-        "saleLowest": 21999,
-        "buyUnlimited": 20470,
-        "spreadPct": -6.95
-      },
       {
         "timestamp": "2026-12-13T13:03:47.531Z",
         "saleLowest": 21997.5,
@@ -28846,15 +28840,15 @@
         "saleLowest": 21000,
         "buyUnlimited": 20690,
         "spreadPct": -1.48
+      },
+      {
+        "timestamp": "2026-12-14T03:52:16.092Z",
+        "saleLowest": 21748,
+        "buyUnlimited": 20690,
+        "spreadPct": -4.86
       }
     ],
     "43526": [
-      {
-        "timestamp": "2026-12-13T13:10:28.313Z",
-        "saleLowest": 3698.15,
-        "buyUnlimited": 3620,
-        "spreadPct": -2.11
-      },
       {
         "timestamp": "2026-12-13T13:28:20.496Z",
         "saleLowest": 3698.15,
@@ -29148,15 +29142,15 @@
         "saleLowest": 3748.88,
         "buyUnlimited": 3400,
         "spreadPct": -9.31
+      },
+      {
+        "timestamp": "2026-12-14T03:58:34.184Z",
+        "saleLowest": 3748.88,
+        "buyUnlimited": 3400,
+        "spreadPct": -9.31
       }
     ],
     "44080": [
-      {
-        "timestamp": "2026-12-13T13:07:57.223Z",
-        "saleLowest": 2579,
-        "buyUnlimited": 2460,
-        "spreadPct": -4.61
-      },
       {
         "timestamp": "2026-12-13T13:25:49.349Z",
         "saleLowest": 2579,
@@ -29450,15 +29444,15 @@
         "saleLowest": 2540,
         "buyUnlimited": 2410,
         "spreadPct": -5.12
+      },
+      {
+        "timestamp": "2026-12-14T03:56:09.505Z",
+        "saleLowest": 2540,
+        "buyUnlimited": 2420,
+        "spreadPct": -4.72
       }
     ],
     "44280": [
-      {
-        "timestamp": "2026-12-13T12:47:43.541Z",
-        "saleLowest": 11200,
-        "buyUnlimited": 10960,
-        "spreadPct": -2.14
-      },
       {
         "timestamp": "2026-12-13T13:06:00.294Z",
         "saleLowest": 11328,
@@ -29752,15 +29746,15 @@
         "saleLowest": 11199.5,
         "buyUnlimited": 10980,
         "spreadPct": -1.96
+      },
+      {
+        "timestamp": "2026-12-14T03:54:13.067Z",
+        "saleLowest": 11199.5,
+        "buyUnlimited": 11000,
+        "spreadPct": -1.78
       }
     ],
     "44698": [
-      {
-        "timestamp": "2026-12-13T12:53:05.241Z",
-        "saleLowest": 2029.5,
-        "buyUnlimited": 1800,
-        "spreadPct": -11.31
-      },
       {
         "timestamp": "2026-12-13T13:11:19.783Z",
         "saleLowest": 2029.5,
@@ -30054,15 +30048,15 @@
         "saleLowest": 1987.5,
         "buyUnlimited": 1850,
         "spreadPct": -6.92
+      },
+      {
+        "timestamp": "2026-12-14T03:59:21.801Z",
+        "saleLowest": 1980,
+        "buyUnlimited": 1840,
+        "spreadPct": -7.07
       }
     ],
     "44772": [
-      {
-        "timestamp": "2026-12-13T12:49:27.141Z",
-        "saleLowest": 3100,
-        "buyUnlimited": 2920,
-        "spreadPct": -5.81
-      },
       {
         "timestamp": "2026-12-13T13:07:42.621Z",
         "saleLowest": 3100,
@@ -30356,15 +30350,15 @@
         "saleLowest": 3100,
         "buyUnlimited": 2950,
         "spreadPct": -4.84
+      },
+      {
+        "timestamp": "2026-12-14T03:55:54.197Z",
+        "saleLowest": 3100,
+        "buyUnlimited": 2950,
+        "spreadPct": -4.84
       }
     ],
     "45089": [
-      {
-        "timestamp": "2026-12-13T12:50:36.175Z",
-        "saleLowest": 3278,
-        "buyUnlimited": 3190,
-        "spreadPct": -2.68
-      },
       {
         "timestamp": "2026-12-13T13:08:49.701Z",
         "saleLowest": 3300,
@@ -30658,15 +30652,15 @@
         "saleLowest": 3180,
         "buyUnlimited": 3110,
         "spreadPct": -2.2
+      },
+      {
+        "timestamp": "2026-12-14T03:56:59.785Z",
+        "saleLowest": 3180,
+        "buyUnlimited": 3110,
+        "spreadPct": -2.2
       }
     ],
     "45135": [
-      {
-        "timestamp": "2026-12-13T13:09:44.141Z",
-        "saleLowest": 2170,
-        "buyUnlimited": 2140,
-        "spreadPct": -1.38
-      },
       {
         "timestamp": "2026-12-13T13:27:33.104Z",
         "saleLowest": 2218.89,
@@ -30960,15 +30954,15 @@
         "saleLowest": 2120,
         "buyUnlimited": 2080,
         "spreadPct": -1.89
+      },
+      {
+        "timestamp": "2026-12-14T03:57:45.781Z",
+        "saleLowest": 2100,
+        "buyUnlimited": 2080,
+        "spreadPct": -0.95
       }
     ],
     "45307": [
-      {
-        "timestamp": "2026-12-13T12:46:30.835Z",
-        "saleLowest": 8799.9,
-        "buyUnlimited": 8380,
-        "spreadPct": -4.77
-      },
       {
         "timestamp": "2026-12-13T13:22:53.338Z",
         "saleLowest": 8700,
@@ -31262,15 +31256,15 @@
         "saleLowest": 8600,
         "buyUnlimited": 8220,
         "spreadPct": -4.42
+      },
+      {
+        "timestamp": "2026-12-14T03:53:12.361Z",
+        "saleLowest": 8600,
+        "buyUnlimited": 8220,
+        "spreadPct": -4.42
       }
     ],
     "46189": [
-      {
-        "timestamp": "2026-12-13T12:45:29.401Z",
-        "saleLowest": 36795,
-        "buyUnlimited": 35500,
-        "spreadPct": -3.52
-      },
       {
         "timestamp": "2026-12-13T13:03:29.796Z",
         "saleLowest": 36794.5,
@@ -31564,15 +31558,15 @@
         "saleLowest": 36697,
         "buyUnlimited": 36010,
         "spreadPct": -1.87
+      },
+      {
+        "timestamp": "2026-12-14T03:51:59.807Z",
+        "saleLowest": 36697,
+        "buyUnlimited": 35200,
+        "spreadPct": -4.08
       }
     ],
     "47524": [
-      {
-        "timestamp": "2026-12-13T13:05:47.061Z",
-        "saleLowest": 14588,
-        "buyUnlimited": 13000,
-        "spreadPct": -10.89
-      },
       {
         "timestamp": "2026-12-13T13:23:49.473Z",
         "saleLowest": 14588,
@@ -31866,15 +31860,15 @@
         "saleLowest": 14249.5,
         "buyUnlimited": 13420,
         "spreadPct": -5.82
+      },
+      {
+        "timestamp": "2026-12-14T03:54:01.735Z",
+        "saleLowest": 14249.5,
+        "buyUnlimited": 13410,
+        "spreadPct": -5.89
       }
     ],
     "47686": [
-      {
-        "timestamp": "2026-12-13T13:10:54.707Z",
-        "saleLowest": 3870,
-        "buyUnlimited": 3670,
-        "spreadPct": -5.17
-      },
       {
         "timestamp": "2026-12-13T13:28:55.221Z",
         "saleLowest": 3870,
@@ -32168,15 +32162,15 @@
         "saleLowest": 3769,
         "buyUnlimited": 3610,
         "spreadPct": -4.22
+      },
+      {
+        "timestamp": "2026-12-14T03:58:57.484Z",
+        "saleLowest": 3799,
+        "buyUnlimited": 3600,
+        "spreadPct": -5.24
       }
     ],
     "47848": [
-      {
-        "timestamp": "2026-12-13T12:43:38.915Z",
-        "saleLowest": 14999.5,
-        "buyUnlimited": 14200,
-        "spreadPct": -5.33
-      },
       {
         "timestamp": "2026-12-13T13:01:37.106Z",
         "saleLowest": 14998.5,
@@ -32470,15 +32464,15 @@
         "saleLowest": 14880,
         "buyUnlimited": 14180,
         "spreadPct": -4.7
+      },
+      {
+        "timestamp": "2026-12-14T03:50:20.012Z",
+        "saleLowest": 14879.5,
+        "buyUnlimited": 14180,
+        "spreadPct": -4.7
       }
     ],
     "48184": [
-      {
-        "timestamp": "2026-12-13T13:08:36.526Z",
-        "saleLowest": 3400,
-        "buyUnlimited": 3290,
-        "spreadPct": -3.24
-      },
       {
         "timestamp": "2026-12-13T13:26:32.218Z",
         "saleLowest": 3450,
@@ -32772,15 +32766,15 @@
         "saleLowest": 3359.5,
         "buyUnlimited": 3180,
         "spreadPct": -5.34
+      },
+      {
+        "timestamp": "2026-12-14T03:56:46.959Z",
+        "saleLowest": 3300,
+        "buyUnlimited": 3200,
+        "spreadPct": -3.03
       }
     ],
     "49282": [
-      {
-        "timestamp": "2026-12-13T12:46:58.533Z",
-        "saleLowest": 3399.5,
-        "buyUnlimited": 3210,
-        "spreadPct": -5.57
-      },
       {
         "timestamp": "2026-12-13T13:05:14.610Z",
         "saleLowest": 3399.5,
@@ -33074,15 +33068,15 @@
         "saleLowest": 3409.5,
         "buyUnlimited": 3230,
         "spreadPct": -5.26
+      },
+      {
+        "timestamp": "2026-12-14T03:53:35.833Z",
+        "saleLowest": 3409.5,
+        "buyUnlimited": 3230,
+        "spreadPct": -5.26
       }
     ],
     "49802": [
-      {
-        "timestamp": "2026-12-13T13:02:58.509Z",
-        "saleLowest": 7980,
-        "buyUnlimited": 7550,
-        "spreadPct": -5.39
-      },
       {
         "timestamp": "2026-12-13T13:21:09.563Z",
         "saleLowest": 7979,
@@ -33376,15 +33370,15 @@
         "saleLowest": 7699.5,
         "buyUnlimited": 7250,
         "spreadPct": -5.84
+      },
+      {
+        "timestamp": "2026-12-14T03:51:31.361Z",
+        "saleLowest": 7650,
+        "buyUnlimited": 7260,
+        "spreadPct": -5.1
       }
     ],
     "50528": [
-      {
-        "timestamp": "2026-12-13T12:50:48.170Z",
-        "saleLowest": 3110,
-        "buyUnlimited": 2930,
-        "spreadPct": -5.79
-      },
       {
         "timestamp": "2026-12-13T13:09:03.991Z",
         "saleLowest": 3110,
@@ -33678,15 +33672,15 @@
         "saleLowest": 2995,
         "buyUnlimited": 2840,
         "spreadPct": -5.18
+      },
+      {
+        "timestamp": "2026-12-14T03:57:11.595Z",
+        "saleLowest": 2950,
+        "buyUnlimited": 2850,
+        "spreadPct": -3.39
       }
     ],
     "51456": [
-      {
-        "timestamp": "2026-12-13T13:09:31.942Z",
-        "saleLowest": 2499.5,
-        "buyUnlimited": 2460,
-        "spreadPct": -1.58
-      },
       {
         "timestamp": "2026-12-13T13:27:20.722Z",
         "saleLowest": 2554,
@@ -33980,15 +33974,15 @@
         "saleLowest": 2490,
         "buyUnlimited": 2400,
         "spreadPct": -3.61
+      },
+      {
+        "timestamp": "2026-12-14T03:57:34.495Z",
+        "saleLowest": 2480,
+        "buyUnlimited": 2380,
+        "spreadPct": -4.03
       }
     ],
     "51841": [
-      {
-        "timestamp": "2026-12-13T13:02:02.752Z",
-        "saleLowest": 6087.5,
-        "buyUnlimited": 5680,
-        "spreadPct": -6.69
-      },
       {
         "timestamp": "2026-12-13T13:20:18.263Z",
         "saleLowest": 6087.5,
@@ -34282,15 +34276,15 @@
         "saleLowest": 5999,
         "buyUnlimited": 5650,
         "spreadPct": -5.82
+      },
+      {
+        "timestamp": "2026-12-14T03:50:44.577Z",
+        "saleLowest": 5998.5,
+        "buyUnlimited": 5600,
+        "spreadPct": -6.64
       }
     ],
     "52711": [
-      {
-        "timestamp": "2026-12-13T13:06:11.416Z",
-        "saleLowest": 7279,
-        "buyUnlimited": 7060,
-        "spreadPct": -3.01
-      },
       {
         "timestamp": "2026-12-13T13:24:13.642Z",
         "saleLowest": 7279,
@@ -34584,15 +34578,15 @@
         "saleLowest": 7139,
         "buyUnlimited": 6860,
         "spreadPct": -3.91
+      },
+      {
+        "timestamp": "2026-12-14T03:54:25.372Z",
+        "saleLowest": 7120,
+        "buyUnlimited": 6840,
+        "spreadPct": -3.93
       }
     ],
     "53026": [
-      {
-        "timestamp": "2026-12-13T13:02:30.200Z",
-        "saleLowest": 7398,
-        "buyUnlimited": 7000,
-        "spreadPct": -5.38
-      },
       {
         "timestamp": "2026-12-13T13:20:41.387Z",
         "saleLowest": 7398,
@@ -34886,15 +34880,15 @@
         "saleLowest": 7300,
         "buyUnlimited": 6710,
         "spreadPct": -8.08
+      },
+      {
+        "timestamp": "2026-12-14T03:51:08.942Z",
+        "saleLowest": 7300,
+        "buyUnlimited": 6900,
+        "spreadPct": -5.48
       }
     ],
     "55135": [
-      {
-        "timestamp": "2026-12-13T13:08:12.941Z",
-        "saleLowest": 5079,
-        "buyUnlimited": 4700,
-        "spreadPct": -7.46
-      },
       {
         "timestamp": "2026-12-13T13:26:02.727Z",
         "saleLowest": 5078.5,
@@ -35185,6 +35179,12 @@
       },
       {
         "timestamp": "2026-12-14T03:38:55.476Z",
+        "saleLowest": 4950,
+        "buyUnlimited": 4700,
+        "spreadPct": -5.05
+      },
+      {
+        "timestamp": "2026-12-14T03:56:22.657Z",
         "saleLowest": 4950,
         "buyUnlimited": 4700,
         "spreadPct": -5.05
